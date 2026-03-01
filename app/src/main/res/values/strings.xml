@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">NFC</string>
+    <string name="main_screen_title">NFC</string>
+    <string name="apdu_service_description">Эмуляция RFID-карты NFC</string>
+</resources>
